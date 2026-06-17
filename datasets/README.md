@@ -15,3 +15,9 @@ This folder stores dataset manifests, not large recordings.
 3. Mark whether it should remain remote-only.
 4. Process only tiny selected samples locally.
 5. Store generated metadata or features, not giant audio archives.
+
+## License Status Values
+
+- `to_verify`: do not download, redistribute, or analyze beyond source review.
+- `cc-by-nc-3.0`: usable for non-commercial work with attribution; keep attribution with every derived output.
+- `page_all_rights_reserved`: page is useful for context, but media should not be copied unless a specific asset has a clearer license.
