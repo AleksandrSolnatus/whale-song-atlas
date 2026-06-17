@@ -26,6 +26,7 @@ This repository should store:
 - Notes
 - Metadata
 - Dataset links
+- Dataset manifests
 - Small example clips only when licensing and file size make sense
 - Generated figures when useful
 

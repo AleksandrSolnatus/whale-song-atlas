@@ -1,0 +1,6 @@
+id,species,role,source_name,source_url,license_status,local_storage,notes
+candidate_watkins_humpback_001,humpback whale,primary_candidate,Watkins Marine Mammal Sound Database,https://whoicf2.whoi.edu/science/B/whalesounds/index.cfm,to_verify,remote_only,Classic marine mammal audio source; site may be intermittently unavailable.
+candidate_noaa_pam_001,humpback whale,primary_candidate,NOAA passive acoustic archives,https://www.ncei.noaa.gov/products/passive-acoustic-data,to_verify,remote_only,Large archive; start with metadata and small selected clips only.
+candidate_watkins_sperm_001,sperm whale,comparison_candidate,Watkins Marine Mammal Sound Database,https://whoicf2.whoi.edu/science/B/whalesounds/index.cfm,to_verify,remote_only,Useful for coda/click-pattern comparison if accessible and licensed.
+candidate_watkins_orca_001,orca,comparison_candidate,Watkins Marine Mammal Sound Database,https://whoicf2.whoi.edu/science/B/whalesounds/index.cfm,to_verify,remote_only,Useful for dialect/call-repertoire comparison if accessible and licensed.
+candidate_noaa_baleen_001,blue or fin whale,comparison_candidate,NOAA passive acoustic archives,https://www.ncei.noaa.gov/products/passive-acoustic-data,to_verify,remote_only,Useful low-frequency patterned-call comparison.
