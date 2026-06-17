@@ -70,3 +70,19 @@ Risky claims to avoid:
 ## Local Storage Promise
 
 The project is designed so a laptop can participate without storing a large audio collection locally. Scripts should stream, cache lightly, or process small selected clips.
+
+## First Probe
+
+Install analysis dependencies:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+Generate the first spectrogram from the manifest:
+
+```bash
+python3 scripts/analyze_probe.py dosits_humpback_ca_001
+```
+
+This writes temporary audio under `data/cache/` and generated outputs under `outputs/`, both of which are ignored by Git.
