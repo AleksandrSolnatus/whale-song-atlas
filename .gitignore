@@ -1,0 +1,21 @@
+# Local audio/cache files
+data/raw/
+data/cache/
+data/downloads/
+*.wav
+*.flac
+*.mp3
+*.aiff
+*.aif
+
+# Generated outputs
+outputs/
+figures/generated/
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# OS/editor
+.DS_Store
